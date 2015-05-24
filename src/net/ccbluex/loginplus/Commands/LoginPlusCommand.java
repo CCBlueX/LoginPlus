@@ -1,6 +1,6 @@
-package gg.web.mck.LoginPlus.Commands;
+package net.ccbluex.loginplus.Commands;
 
-import gg.web.mck.LoginPlus.main.main;
+import net.ccbluex.loginplus.main.main;
 import org.bukkit.ChatColor;
 import org.bukkit.Location;
 import org.bukkit.command.Command;

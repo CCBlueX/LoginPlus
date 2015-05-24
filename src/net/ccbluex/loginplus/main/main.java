@@ -1,10 +1,10 @@
-package gg.web.mck.LoginPlus.main;
+package net.ccbluex.loginplus.main;
 
-import gg.web.mck.LoginPlus.Commands.ChangePassword;
-import gg.web.mck.LoginPlus.Commands.LoginC;
-import gg.web.mck.LoginPlus.Commands.LoginPlusCommand;
-import gg.web.mck.LoginPlus.Commands.Register;
-import gg.web.mck.LoginPlus.Listener.Events;
+import net.ccbluex.loginplus.Commands.ChangePassword;
+import net.ccbluex.loginplus.Commands.LoginC;
+import net.ccbluex.loginplus.Commands.LoginPlusCommand;
+import net.ccbluex.loginplus.Commands.Register;
+import net.ccbluex.loginplus.Listener.Events;
 import java.io.File;
 import java.io.IOException;
 import java.util.ArrayList;

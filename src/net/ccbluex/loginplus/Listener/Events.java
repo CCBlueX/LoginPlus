@@ -1,6 +1,6 @@
-package gg.web.mck.LoginPlus.Listener;
+package net.ccbluex.loginplus.Listener;
 
-import gg.web.mck.LoginPlus.main.main;
+import net.ccbluex.loginplus.main.main;
 import java.util.UUID;
 import org.bukkit.Bukkit;
 import org.bukkit.ChatColor;

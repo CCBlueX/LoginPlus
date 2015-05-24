@@ -1,9 +1,7 @@
-package gg.web.mck.LoginPlus.Commands;
+package net.ccbluex.loginplus.Commands;
 
-import gg.web.mck.LoginPlus.main.main;
-
+import net.ccbluex.loginplus.main.main;
 import java.util.UUID;
-
 import org.bukkit.ChatColor;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
